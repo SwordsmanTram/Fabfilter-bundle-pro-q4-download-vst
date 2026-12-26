@@ -8,7 +8,7 @@ Fabfilter Pro-Q 4, Pro-R 2, Saturn 2, Simplon, Timeless 3, Twin 3, Pro-C 2, Pro-
 1. First, open the setup from the folder: WIN --> Setup --> Fabfilter Bundle 2026.5
 2. Open the crack IN --> Update --> Fabfilter Total Bundle Update 2026.5
 3. Locate the FabFilter plugins in your DAW (for example, in FL Studio, use the "Manage plugins" feature).
-4. Generate a code using the crack and paste it into the plugin.
+4. Generate a code using the crack and paste it into the plugin
 
 The installation process for Mac is similar, but uses a different folder.
 
